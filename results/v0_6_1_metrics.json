@@ -1,0 +1,59 @@
+{
+  "version": "v0.6.1_target_native",
+  "date": "2026-05-21",
+  "approach": "\u6bcf\u4e2a\u9776\u70b9\u72ec\u7acb\u4ece ChEMBL \u6293\u5168\u90e8 IC50\uff0c\u907f\u514d v0.6 \u6df7\u5408\u9776\u70b9\u6c61\u67d3",
+  "targets": {
+    "ERalpha": "ER-\u03b1 \u2014 \u5f02\u9ec4\u916e\u7ecf\u5178\u9776\u70b9\uff08\u9aa8\u5bc6\u5ea6/\u66f4\u5e74\u671f\uff09",
+    "ERbeta": "ER-\u03b2 \u2014 Equol \u9ad8\u9009\u62e9\u6027",
+    "PI3K": "PI3K \u2014 \u9888\u690e\u8f6f\u9aa8\u7ec6\u80de\u51cb\u4ea1",
+    "AKT1": "AKT1 \u2014 \u6297\u51cb\u4ea1/\u795e\u7ecf\u4fdd\u62a4",
+    "MMP9": "MMP-9 \u2014 \u690e\u95f4\u76d8\u9000\u53d8\u6838\u5fc3\u9176"
+  },
+  "per_target_results": {
+    "ERalpha": {
+      "n": 2939,
+      "n_high": 1712,
+      "n_low": 1227,
+      "cv_auc": 0.948,
+      "cv_acc": 0.88,
+      "data_source": "all_druglike",
+      "status": "trained"
+    },
+    "ERbeta": {
+      "n": 1726,
+      "n_high": 1001,
+      "n_low": 725,
+      "cv_auc": 0.924,
+      "cv_acc": 0.871,
+      "data_source": "all_druglike",
+      "status": "trained"
+    },
+    "PI3K": {
+      "n": 2858,
+      "n_high": 1382,
+      "n_low": 1476,
+      "cv_auc": 0.912,
+      "cv_acc": 0.843,
+      "data_source": "all_druglike",
+      "status": "trained"
+    },
+    "AKT1": {
+      "n": 2688,
+      "n_high": 1891,
+      "n_low": 797,
+      "cv_auc": 0.933,
+      "cv_acc": 0.884,
+      "data_source": "all_druglike",
+      "status": "trained"
+    },
+    "MMP9": {
+      "n": 1826,
+      "n_high": 1046,
+      "n_low": 780,
+      "cv_auc": 0.935,
+      "cv_acc": 0.87,
+      "data_source": "all_druglike",
+      "status": "trained"
+    }
+  }
+}

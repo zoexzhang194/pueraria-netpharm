@@ -1,0 +1,110 @@
+{
+  "version": "v0.6_fast",
+  "date": "2026-05-21",
+  "n_compounds": 91,
+  "n_targets": 5,
+  "targets": {
+    "ERalpha": "ER-alpha \u7ecf\u5178\u5f02\u9ec4\u916e\u9776\u70b9",
+    "ERbeta": "ER-beta Equol \u9ad8\u9009\u62e9\u6027",
+    "PI3K": "PI3K \u9888\u690e\u8f6f\u9aa8\u51cb\u4ea1\u901a\u8def",
+    "AKT1": "AKT1 \u6297\u51cb\u4ea1 / \u795e\u7ecf\u4fdd\u62a4",
+    "MMP9": "MMP-9 \u690e\u95f4\u76d8\u9000\u53d8\u6838\u5fc3\u9176"
+  },
+  "coverage": {
+    "ERalpha": {
+      "n_data": 3,
+      "n_high": 1
+    },
+    "ERbeta": {
+      "n_data": 3,
+      "n_high": 1
+    },
+    "PI3K": {
+      "n_data": 0,
+      "n_high": 0
+    },
+    "AKT1": {
+      "n_data": 1,
+      "n_high": 0
+    },
+    "MMP9": {
+      "n_data": 0,
+      "n_high": 0
+    }
+  },
+  "per_target": {
+    "ERalpha": {
+      "n_data": 3,
+      "n_high": 1,
+      "cv_auc": null,
+      "status": "insufficient (n=3, high=1)"
+    },
+    "ERbeta": {
+      "n_data": 3,
+      "n_high": 1,
+      "cv_auc": null,
+      "status": "insufficient (n=3, high=1)"
+    },
+    "PI3K": {
+      "n_data": 0,
+      "n_high": 0,
+      "cv_auc": null,
+      "status": "insufficient (n=0, high=0)"
+    },
+    "AKT1": {
+      "n_data": 1,
+      "n_high": 0,
+      "cv_auc": null,
+      "status": "insufficient (n=1, high=0)"
+    },
+    "MMP9": {
+      "n_data": 0,
+      "n_high": 0,
+      "cv_auc": null,
+      "status": "insufficient (n=0, high=0)"
+    }
+  },
+  "synergy_top10": [
+    {
+      "chembl_id": "CHEMBL204438",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL241609",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL3698624",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL6665",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL131921",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL203854",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL491174",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL1641642",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL202996",
+      "synergy_score": 0.0
+    },
+    {
+      "chembl_id": "CHEMBL1479463",
+      "synergy_score": 0.0
+    }
+  ],
+  "synergy_p90": 0.0
+}
