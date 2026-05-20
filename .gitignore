@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data (大文件不进 git)
+data/*.csv
+data/*.parquet
+data/*.h5
+!data/.gitkeep
+
+# Models
+results/*.pt
+results/*.pkl
+results/*.h5
+!results/.gitkeep
+
+# Figures (大图)
+figures/*.png
+figures/*.pdf
+!figures/.gitkeep
+
+# Env
+.venv/
+.env
+*.log
+
+# IDE
+.vscode/
+.idea/

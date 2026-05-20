@@ -1,0 +1,4 @@
+,Accuracy_mean,Accuracy_std,AUC_mean,AUC_std
+RandomForest,0.444,0.157,0.833,0.236
+GradientBoosting,0.778,0.314,1.0,0.0
+SVM,0.667,0.272,1.0,0.0
