@@ -1,0 +1,19 @@
+{
+  "version": "v0.5",
+  "date": "2026-05-21",
+  "dataset": {
+    "candidate_pool": 131,
+    "with_activity": 91,
+    "high_activity": 30,
+    "low_activity": 61
+  },
+  "best_model": {
+    "Feature": "Morgan_FP",
+    "Model": "RandomForest",
+    "CV_Accuracy": 0.862857142857143,
+    "CV_AUC": 0.9405555555555557,
+    "Test_Accuracy": 0.6842105263157895,
+    "Test_AUC": 0.8333333333333333,
+    "Test_F1": 0.4
+  }
+}
